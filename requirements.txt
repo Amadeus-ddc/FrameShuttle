@@ -1,0 +1,5 @@
+# Use a separate CPython environment for the controller.
+# Blender uses its own Python and NumPy installation.
+numpy>=2.0,<3
+Pillow>=10.1
+psutil>=6,<8
